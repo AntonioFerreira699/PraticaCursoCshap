@@ -1,0 +1,61 @@
+# --- Compilação e build do .NET ---
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+out/
+
+# --- Arquivos temporários do Visual Studio / Rider / VS Code ---
+.vs/
+.idea/
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.userprefs
+*.cache
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# --- Pacotes e cache do NuGet ---
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# --- Testes ---
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+coverage/
+
+# --- Sistema operacional ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Logs e variáveis de ambien=te ---
+*.log
+*.tmp
+.env
+.env.*
